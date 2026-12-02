@@ -529,3 +529,8 @@ h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 400; color: var(--
 @media (max-width: 560px) {
   .footer-top { grid-template-columns: 1fr; }
 }
+
+/* ---- FAQ (Health tech page) ---- */
+.faq-list { display: grid; gap: 28px; max-width: 75ch; }
+.faq-item h3 { margin: 0 0 8px; }
+.faq-item p { color: var(--muted); font-size: 1.02rem; }
