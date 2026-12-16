@@ -447,6 +447,7 @@ h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 400; color: var(--
 /* Proof bar (replaces the logo row on Home) */
 .sp-proof { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 32px; }
 .sp-proof li { font-family: var(--font-serif); font-size: 1.12rem; line-height: 1.35; color: #4a564e; text-align: center; }
+.sp-proof--3 { grid-template-columns: repeat(3, 1fr); }
 
 /* Three-step version of the methodology row */
 .steps.steps--3 { grid-template-columns: repeat(3, 1fr); }
@@ -473,6 +474,7 @@ h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 400; color: var(--
 
 @media (max-width: 960px) {
   .sp-proof { grid-template-columns: 1fr 1fr; }
+  .sp-proof--3 { grid-template-columns: 1fr; }
 }
 @media (max-width: 820px) {
   .steps.steps--3 { grid-template-columns: 1fr; }
