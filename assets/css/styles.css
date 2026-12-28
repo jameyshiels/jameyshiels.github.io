@@ -536,3 +536,8 @@ h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 400; color: var(--
 .faq-list { display: grid; gap: 28px; max-width: 75ch; }
 .faq-item h3 { margin: 0 0 8px; }
 .faq-item p { color: var(--muted); font-size: 1.02rem; }
+
+/* Privacy policy page */
+.privacy h2 { margin-top: 36px; margin-bottom: 10px; }
+.privacy h2:first-child { margin-top: 0; }
+.privacy p + p { margin-top: 12px; }
