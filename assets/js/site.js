@@ -64,9 +64,8 @@
             '<a class="brand" href="index.html">Exploring Digital</a>' +
             "<p>Fractional CMO and AI marketing engine for small businesses, nonprofits and health tech.</p>" +
             '<div class="socials">' +
-              '<a href="#" aria-label="LinkedIn">' + icons.linkedin + "</a>" +
-              '<a href="#" aria-label="X">' + icons.x + "</a>" +
-              '<a href="#" aria-label="Website">' + icons.globe + "</a>" +
+              '<a href="https://www.linkedin.com/in/jameyshiels/" target="_blank" rel="noopener" aria-label="LinkedIn">' + icons.linkedin + "</a>" +
+              '<a href="https://x.com/jameyshiels" target="_blank" rel="noopener" aria-label="X">' + icons.x + "</a>" +
             "</div>" +
           "</div>" +
           '<div class="footer-col"><h4>Pages</h4><ul>' +
